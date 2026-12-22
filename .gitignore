@@ -1,0 +1,11 @@
+# Compiled class files and build output
+*.class
+out/
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+
+# Documentation / guides (codes only)
+GUIDE.md
+README.md
